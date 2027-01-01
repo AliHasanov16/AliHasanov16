@@ -4,7 +4,7 @@
 
 **Junior .NET Developer · Logo ERP Integrations · Real-time Systems**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-alihasanov16.github.io-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alihasanov16.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-alihasanov.dev-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alihasanov.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Hasanov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-hasanov-19494136a/)
 [![Email](https://img.shields.io/badge/Email-alihasanov1616%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alihasanov1616@gmail.com)
 
@@ -91,6 +91,6 @@ Web-based project and task management portal with multi-role authorization and a
 
 <div align="center">
 
-<sub>Interested in working together? Request my CV through the <a href="https://alihasanov16.github.io/#cv-talep">form on my portfolio</a> or send me an email.</sub>
+<sub>Interested in working together? Request my CV through the <a href="https://alihasanov.dev/#cv-talep">form on my portfolio</a> or send me an email.</sub>
 
 </div>
